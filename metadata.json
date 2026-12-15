@@ -1,0 +1,6 @@
+{
+  "name": "Yanthram (യന്ത്രം)",
+  "description": "Construction equipment booking across all 14 districts of Kerala via WhatsApp — available in Malayalam, English, and Hindi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

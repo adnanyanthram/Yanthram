@@ -1,0 +1,270 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   Yanthram (യന്ത്രം) — Design Tokens & Industrial Kerala Visual System
+   ========================================================================== */
+:root {
+  /* Brand & Surface Palette */
+  --color-yellow: #F5B800;
+  --color-yellow-hover: #E0A600;
+  --color-yellow-soft: rgba(245, 184, 0, 0.14);
+  --color-black: #121212;
+  --color-surface-dark: #1B1B1B;
+  --color-surface-dark-2: #242424;
+  --color-laterite: #B5502D;
+  --color-laterite-soft: rgba(181, 80, 45, 0.12);
+  --color-monsoon: #1F5E45;
+  --color-monsoon-soft: rgba(31, 94, 69, 0.14);
+  --color-offwhite: #F7F4EE;
+  --color-white: #FFFFFF;
+  --color-ink: #161616;
+  --color-ink-muted: #524F4A;
+  --color-border-light: rgba(18, 18, 18, 0.10);
+  --color-border-dark: rgba(255, 255, 255, 0.12);
+
+  /* Typography */
+  --font-display: 'Outfit', 'Noto Sans Malayalam', 'Noto Sans Devanagari', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', 'Noto Sans Malayalam', 'Noto Sans Devanagari', sans-serif;
+  --font-ml: 'Noto Sans Malayalam', 'Manjari', sans-serif;
+  --font-hi: 'Noto Sans Devanagari', 'Plus Jakarta Sans', sans-serif;
+
+  /* Spacing & Radii */
+  --container-max: 1200px;
+  --legal-max: 720px;
+  --radius-card: 16px;
+  --radius-btn: 12px;
+  --section-py-mobile: 64px;
+  --section-py-desktop: 96px;
+
+  /* Elevation & Motion */
+  --shadow-card: 0 10px 30px -12px rgba(18, 18, 18, 0.12);
+  --shadow-card-hover: 0 20px 44px -16px rgba(18, 18, 18, 0.22);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 180ms;
+  --dur-med: 320ms;
+}
+
+/* Base & Script-Specific Typography Discipline */
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-offwhite);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html[lang="ml"] body {
+  font-family: var(--font-ml);
+  line-height: 1.72;
+}
+
+html[lang="hi"] body {
+  font-family: var(--font-hi);
+  line-height: 1.65;
+}
+
+html[lang="en"] body {
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+html[lang="ml"] h1,
+html[lang="ml"] h2,
+html[lang="ml"] h3 {
+  font-family: var(--font-ml);
+  line-height: 1.32;
+}
+
+html[lang="hi"] h1,
+html[lang="hi"] h2,
+html[lang="hi"] h3 {
+  font-family: var(--font-hi);
+  line-height: 1.3;
+}
+
+/* Accessible Focus Rings */
+:focus-visible {
+  outline: 3px solid var(--color-yellow);
+  outline-offset: 2px;
+}
+
+/* Skip Link */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 1000;
+  background: var(--color-yellow);
+  color: var(--color-black);
+  font-weight: 700;
+  padding: 12px 18px;
+  border-radius: 10px;
+  transition: top var(--dur-fast) var(--ease-out-expo);
+}
+.skip-link:focus {
+  top: 16px;
+}
+
+/* Layout Container & Section Spacing */
+.yanthram-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+@media (min-width: 640px) {
+  .yanthram-container {
+    padding-inline: 24px;
+  }
+}
+
+.yanthram-section {
+  padding-block: var(--section-py-mobile);
+}
+@media (min-width: 1024px) {
+  .yanthram-section {
+    padding-block: var(--section-py-desktop);
+  }
+}
+
+/* Consistent Card System (16px radius, single elevation) */
+.yanthram-card {
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  transition:
+    transform var(--dur-med) var(--ease-out-expo),
+    box-shadow var(--dur-med) var(--ease-out-expo),
+    border-color var(--dur-fast) ease;
+}
+
+/* Hero Cinematic Push-In (CSS fallback + gentle continuous motion) */
+@keyframes heroPushIn {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.hero-bg-zoom {
+  animation: heroPushIn 26s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Floating WhatsApp Button Pulse & Bob (every 4s) */
+@keyframes waPulseRing {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.7;
+  }
+  55% {
+    transform: scale(1.55);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.55);
+    opacity: 0;
+  }
+}
+
+@keyframes waGentleBob {
+  0%, 75%, 100% {
+    transform: translateY(0);
+  }
+  85% {
+    transform: translateY(-5px);
+  }
+  92% {
+    transform: translateY(0);
+  }
+}
+
+.wa-fab {
+  animation: waGentleBob 4s ease-in-out infinite;
+}
+
+.wa-fab__ring {
+  animation: waPulseRing 4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* District Pin Ripple */
+@keyframes pinGlow {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.35);
+  }
+}
+
+.district-pin-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pinGlow 2.8s ease-in-out infinite;
+}
+
+/* Language Switch Subtle Text Slide */
+@keyframes langFadeSlide {
+  from {
+    opacity: 0.7;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.lang-transition {
+  animation: langFadeSlide 220ms var(--ease-out-expo);
+}
+
+/* Button Tactile Press Squash */
+.btn-tactile {
+  transition:
+    transform 140ms var(--ease-out-expo),
+    background-color 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+.btn-tactile:active {
+  transform: scale(0.97);
+}
+
+/* Hide scrollbars cleanly for horizontal category rails on mobile */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Strict Reduced-Motion Compliance */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-bg-zoom,
+  .wa-fab,
+  .wa-fab__ring,
+  .district-pin-ring,
+  .lang-transition {
+    animation: none !important;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
