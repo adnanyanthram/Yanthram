@@ -102,7 +102,7 @@ export const LEGAL_T: Record<Lang, { privacy: LegalDoc; terms: LegalDoc; dataDel
           bullets: [
             'ഇമെയിൽ: support@yanthram.in',
             'വാട്സാപ്പ് / ഫോൺ: +91 93602 41903',
-            'വിലാസം: [BUSINESS ADDRESS]',
+            'വിലാസം: മലപ്പുറം, കേരളം',
           ],
         },
       ],
@@ -157,7 +157,7 @@ export const LEGAL_T: Record<Lang, { privacy: LegalDoc; terms: LegalDoc; dataDel
           id: 'contact',
           heading: '4. ബന്ധപ്പെടാൻ',
           paragraphs: [
-            'ഈ നിബന്ധനകളെക്കുറിച്ചുള്ള സംശയങ്ങൾക്ക് support@yanthram.in എന്ന ഇമെയിലിലോ +91 93602 41903 എന്ന നമ്പറിലോ ബന്ധപ്പെടാം. വിലാസം: [BUSINESS ADDRESS].',
+            'ഈ നിബന്ധനകളെക്കുറിച്ചുള്ള സംശയങ്ങൾക്ക് support@yanthram.in എന്ന ഇമെയിലിലോ +91 93602 41903 എന്ന നമ്പറിലോ ബന്ധപ്പെടാം. വിലാസം: മലപ്പുറം, കേരളം.',
           ],
         },
       ],
@@ -280,7 +280,7 @@ export const LEGAL_T: Record<Lang, { privacy: LegalDoc; terms: LegalDoc; dataDel
           bullets: [
             'Email: support@yanthram.in',
             'WhatsApp / Phone: +91 93602 41903',
-            'Address: [BUSINESS ADDRESS]',
+            'Address: Malappuram, Kerala',
           ],
         },
       ],
@@ -331,7 +331,7 @@ export const LEGAL_T: Record<Lang, { privacy: LegalDoc; terms: LegalDoc; dataDel
           id: 'contact',
           heading: '4. Contact & legal notices',
           paragraphs: [
-            'Questions about these draft terms can be sent to support@yanthram.in or +91 93602 41903. Business address: [BUSINESS ADDRESS].',
+            'Questions about these draft terms can be sent to support@yanthram.in or +91 93602 41903. Business address: Malappuram, Kerala.',
           ],
         },
       ],
@@ -450,7 +450,7 @@ export const LEGAL_T: Record<Lang, { privacy: LegalDoc; terms: LegalDoc; dataDel
           bullets: [
             'ईमेल: support@yanthram.in',
             'व्हाट्सएप / फोन: +91 93602 41903',
-            'पता: [BUSINESS ADDRESS]',
+            'पता: मलप्पुरम, केरल',
           ],
         },
       ],
@@ -501,7 +501,7 @@ export const LEGAL_T: Record<Lang, { privacy: LegalDoc; terms: LegalDoc; dataDel
           id: 'contact',
           heading: '4. संपर्क जानकारी',
           paragraphs: [
-            'इन शर्तों से जुड़े किसी भी सवाल के लिए support@yanthram.in या +91 93602 41903 पर संपर्क करें। पता: [BUSINESS ADDRESS]।',
+            'इन शर्तों से जुड़े किसी भी सवाल के लिए support@yanthram.in या +91 93602 41903 पर संपर्क करें। पता: मलप्पुरम, केरल।',
           ],
         },
       ],

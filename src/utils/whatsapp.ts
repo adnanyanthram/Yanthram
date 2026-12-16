@@ -7,7 +7,7 @@ export const CONTACT = {
   email: 'support@yanthram.in',
   mailtoHref: 'mailto:support@yanthram.in',
   website: 'yanthram.in',
-  address: '[BUSINESS ADDRESS]',
+  address: 'Malappuram, Kerala',
 } as const;
 
 export function buildWhatsAppUrl(message: string): string {
